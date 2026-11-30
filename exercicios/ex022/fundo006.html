@@ -3,19 +3,28 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Teste de Imagem de Fundo</title>
+    <title>Fundo fixo de tela</title>
     <style>
         body{
-            height: 100vh;
+            /*height: 100vh;
             background-color: black;
             background-image: url("imagens/wallpaper002.jpg");
             background-position: center center;
-            background-repeat: no-repeat;
+            background-repeat: repeat-y;
             background-size: cover ;
+            background-attachment: fixed;*/
+
+
+            /*  Shorthand - background
+                color > image > position > repeat > [size] > attachment 
+            */
+
+            background: black url("imagens/wallpaper002.jpg") center center no-repeat fixed;
+            background-size: cover;
         }
         main{
             background-color: white;
-            width: 400px;
+            max-width: 400px;
             padding: 10px;
             margin: auto;
             border:  1px solid darkblue;
@@ -29,7 +38,7 @@
 <body>
     <main>
         <h1>Teste de Imagem de Fundo</h1>
-        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Totam voluptate, ut commodi dolore ratione ad asperiores, dolorem, repudiandae natus optio consequatur provident et non repellendus ab! Delectus id corporis nisi?Lorem ipsum dolor sit amet consectetur adipisicing elit. Incidunt optio, tempora nam esse dolorum natus ad ex quae rerum perferendis, unde nobis ea reiciendis eligendi, consequatur possimus aperiam nihil labore. Lorem ipsum dolor sit amet consectetur adipisicing elit. Quo optio deserunt aspernatur at eveniet fuga in ullam ad tempore cupiditate dolorum facilis, mollitia et, illum non veniam laboriosam quia eligendi.</p>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Totam voluptate, ut commodi dolore ratione ad asperiores, dolorem, repudiandae natus optio consequatur provident et non repellendus ab! Delectus id corporis nisi?Lorem ipsum dolor sit amet consectetur adipisicing elit. Incidunt optio, tempora nam esse dolorum natus ad ex quae rerum perferendis, unde nobis ea reiciendis eligendi, consequatur possimus aperiam nihil labore. Lorem ipsum dolor sit amet consectetur adipisicing elit. Quo optio deserunt aspernatur at eveniet fuga in ullam ad tempore cupiditate dolorum facilis, mollitia et, illum non veniam laboriosam quia eligendi.Lorem ipsum dolor sit amet consectetur adipisicing elit. Totam voluptate, ut commodi dolore ratione ad asperiores, dolorem, repudiandae natus optio consequatur provident et non repellendus ab! Delectus id corporis nisi?Lorem ipsum dolor sit amet consectetur adipisicing elit. Incidunt optio, tempora nam esse dolorum natus ad ex quae rerum perferendis, unde nobis ea reiciendis eligendi, consequatur possimus aperiam nihil labore. Lorem ipsum dolor sit amet consectetur adipisicing elit. Quo optio deserunt aspernatur at eveniet fuga in ullam ad tempore cupiditate dolorum facilis, mollitia et, illum non veniam laboriosam quia eligendi.Lorem ipsum dolor sit amet consectetur adipisicing elit. Totam voluptate, ut commodi dolore ratione ad asperiores, dolorem, repudiandae natus optio consequatur provident et non repellendus ab! Delectus id corporis nisi?Lorem ipsum dolor sit amet consectetur adipisicing elit. Incidunt optio, tempora nam esse dolorum natus ad ex quae rerum perferendis, unde nobis ea reiciendis eligendi, consequatur possimus aperiam nihil labore. Lorem ipsum dolor sit amet consectetur adipisicing elit. Quo optio deserunt aspernatur at eveniet fuga in ullam ad tempore cupiditate dolorum facilis, mollitia et, illum non veniam laboriosam quia eligendi.Lorem ipsum dolor sit amet consectetur adipisicing elit. Totam voluptate, ut commodi dolore ratione ad asperiores, dolorem, repudiandae natus optio consequatur provident et non repellendus ab! Delectus id corporis nisi?Lorem ipsum dolor sit amet consectetur adipisicing elit. Incidunt optio, tempora nam esse dolorum natus ad ex quae rerum perferendis, unde nobis ea reiciendis eligendi, consequatur possimus aperiam nihil labore. Lorem ipsum dolor sit amet consectetur adipisicing elit. Quo optio deserunt aspernatur at eveniet fuga in ullam ad tempore cupiditate dolorum facilis, mollitia et, illum non veniam laboriosam quia eligendi.Lorem ipsum dolor sit amet consectetur adipisicing elit. Totam voluptate, ut commodi dolore ratione ad asperiores, dolorem, repudiandae natus optio consequatur provident et non repellendus ab! Delectus id corporis nisi?Lorem ipsum dolor sit amet consectetur adipisicing elit. Incidunt optio, tempora nam esse dolorum natus ad ex quae rerum perferendis, unde nobis ea reiciendis eligendi, consequatur possimus aperiam nihil labore. Lorem ipsum dolor sit amet consectetur adipisicing elit. Quo optio deserunt aspernatur at eveniet fuga in ullam ad tempore cupiditate dolorum facilis, mollitia et, illum non veniam laboriosam quia eligendi.</p>
     </main>
 </body>
 </html>
